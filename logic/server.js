@@ -34,11 +34,12 @@ app.use(
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.status(200).json({ message: "Passport is running smooth" });
+  res.status(200).json({ sucess: true, message: "OK" });
 });
 
 app.use("/api/v1/healthy", (req, res) => {
   res.status(200).json({
+    sucess: true,
     message: "System is healthy",
   });
 });

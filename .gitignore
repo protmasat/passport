@@ -49,3 +49,7 @@ docker-compose.override.yml
 # Optional: if you're adding frontend later and it has its own folder
 client/node_modules/
 client/build/
+
+notes.md
+
+api/

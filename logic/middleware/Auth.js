@@ -17,6 +17,7 @@ const requireAuth = async (req, res, next) => {
     const { _id } = jwt.verify(token, process.env.JWT_SECRET);
 
     const user = await UserModel.findById(_id).select("_id");
+
     if (!user) {
       return res.status(401).json({
         success: false,
